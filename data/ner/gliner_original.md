@@ -1,0 +1,327 @@
+# HCA_32_157_22_OVasDeLisboa.txt
+## date: 27
+- x date | April the 21.st 1748
+- x date | the 25th
+- date | yesterday
+- x date | The 26
+- x date | 27th D.
+- x date | The 28th
+- x date | The 29th
+- x date | The 30th
+- date | May
+- x date | The 4th D.o
+- date | yesterday
+- x date | The 5th D.o
+- x date | The 8th D.o
+- x date | 9th May 1748
+- x date | 10th of may
+- x date | 1748
+- x date | 11th of May
+- x date | The 12th of May
+- x date | The 13th of May 1748
+- x date | The 14th of May
+- x date | 1748
+- x date | 15th of May
+- date | May
+- date | yesterdaynoon
+- date | yesterday
+- x date | 17th of May
+- date | 4 this Morning
+
+## location: 45
+- x | location | Lisboa
+- x | location | Sanlucar
+- x | location | spain
+- x | location | Amsterdam
+- x | location | Holland
+- x | location | Sanlucar
+- location | Sipiones
+- x | location | Almonte
+- x | location | Almonte
+- x | location | Cape St Marys
+- x | location | Cape St. Vincent
+- x | location | Albufeira
+- x | location | Albufeira
+- x | location | Albufeira road
+- x | location | Albufeira
+- location | NE
+- x | location | Cape Saint Vincent
+- x | location | Lagos
+- x | location | Cape Saint Vincent
+- x | location | Sesimbra Cape
+- x | location | rock of Lisbon
+- x | location | Cape Espichel
+- x | location | Cape Espichel
+- x | location | Cape Espichel
+- x | location | Cape Espichel
+- location | Vigoe
+- x | location | the rock of Lisbon
+- x | location | the rock of Lisbon
+- x | location | Berlengas
+- x | location | The Lisboa
+- x | location | Berlengas
+- location | M.T.S.
+- location | North
+- x | location | Bristol
+- location | Londg
+- x | location | Bristol
+- location | Zenith Dist
+- location | M.S.
+- location | E. Dist.
+- location | Rade Sounded
+- location | Heary
+- location | Heavy Ram
+- x | location | Isle of weight Bear yt
+- x | location | Norway
+- x | location | Isle of weight Pore WMt
+
+# HCA_32_131_1A_LaMadonnaSantissimaRosario.txt
+## date: 32
+- x | date | Vendredi 24me May 1748
+- x | date | Dimanche 26 May 1748
+- date | hier midi
+- x | date | Lundi 27me
+- x | date | Mecredi 29me
+- x | date | Jeudi 30me
+- date | Vendredi
+- x | date | 31me
+- x | date | Samedi premier juin 1748
+- date | hier midi
+- x | date | 2me Juin 1748
+- date | Lundi
+- date | Mardi
+- date | Mercredi
+- x | date | 6me Juin 1748
+- date | Mercredi
+- x | date | Vendredi 14me Juin 1748
+- x | date | Samedi 15me
+- date | Dimanche
+- date | hier midi
+- date | Lundi
+- date | hier midi
+- date | Mercredi
+- x | date | 19me
+- x | date | Jeudi 20me Juin 1748
+- date | hier midi
+- x | date | Samedi 22me
+- x | date | Dimanche 23me Juin 1748
+- x | date | 19me
+- x | date | Lundi 24me
+- date | hier midi
+- x | date | Juin 1748
+
+## location: 81
+- x | location | Amsterdam
+- location | La Bandra
+- x | location | Malte
+- x | location | Riviere de St. Lúcar
+- location | Lovoie
+- location | Le Como
+- x | location | La Barre de NE de Faro
+- x | location | la barrete de Faro
+- location | Le neuve
+- x | location | Le Cap St. Vincent
+- x | location | Cap St. Vincent
+- x | location | Cap Espichel
+- x | location | Setúbal
+- location | Louoye
+- x | location | Cap Montego
+- location | Bar Lingue
+- location | Villons Englois
+- x | location | Galis
+- location | Vienne
+- x | location | Ville de Conde
+- location | Louoÿe
+- x | location | Le monte St. to Reges
+- location | Ville de la Garde
+- location | Louoÿe
+- location | La Costé
+- location | la Brie
+- x | location | Bayonne
+- x | location | la Garde
+- x | location | Cap Sillere
+- location | Brasse d'Eaufonde
+- location | Sable Basuse
+- location | Le Bautande
+- location | Mardy
+- x | location | Bayonne
+- location | dreoussous
+- x | location | Rade de Bayonne
+- location | Le Bautanes
+- location | l'îsle
+- location | L'îsle
+- location | l'îsle
+- location | l'îsle
+- location | l'îsle
+- location | L'îsle
+- location | la rade de lîsle
+- location | l'îsle
+- location | L'îsle
+- location | Sa Lure
+- location | Lon La Coste
+- location | Ris
+- location | La Gran Voille
+- x | location | Monte Laure
+- x | location | Le Cap Finisterre
+- location | Rive
+- x | location | Le Monte Laure
+- location | Gouverne de Sus
+- location | Le Seu
+- x | location | Laure
+- location | Le Vilage
+- location | Le Bautem
+- x | location | Laure
+- location | Louoÿe
+- location | Les Lesison
+- x | location | Le Cap Finisterre
+- location | N 1/4 NE
+- location | N 1/4 NO
+- x | location | Le Cap Finisterre
+- location | Les Rumb
+- location | Nord
+- location | Le Piune Nord
+- location | Cap Finisterre
+- location | NNE
+- x | location | Sorlingue
+- x | location | Sorlingue
+- location | Mardy
+- location | Ren Contray Cantite
+- location | Porlanme
+- x | location | Pointe St. Elene
+- location | portan
+- x | location | la pointe St. Elenne
+- x | location | Cap de Vebesiers
+- location | La Pte. des perres mer
+
+# HCA_32_1828_2_StadenStockholm.txt
+## date: 74
+- x | date | Anno 1709
+- x | date | 23
+- x | date | den 24
+- x | date | den 25
+- x | date | den 26
+- x | date | 27
+- x | date | 22
+- x | date | 28
+- x | date | 29
+- x | date | den 30
+- x | date | 1 december
+- x | date | 2
+- date | de maendags
+- x | date | den 3
+- x | date | den 4
+- x | date | den 5
+- x | date | 6
+- x | date | 7
+- x | date | 8
+- x | date | 9
+- x | date | 10
+- x | date | 11
+- x | date | Den 12
+- x | date | Den 13
+- x | date | Den 14
+- x | date | den 15
+- x | date | den 16
+- x | date | Den 17
+- x | date | den 18
+- x | date | Den 19
+- x | date | den 20
+- x | date | den 21
+- x | date | den 22
+- x | date | 23
+- x | date | 23
+- x | date | 24
+- x | date | Dingsdag
+- x | date | 24
+- x | date | 25
+- x | date | 26
+- x | date | 27
+- x | date | 28
+- x | date | den 29
+- x | date | den 30
+- x | date | 1 Januari
+- x | date | 5
+- x | date | 6
+- x | date | 7
+- x | date | 7
+- x | date | den 11
+- x | date | den 12
+- x | date | den 13
+- x | date | 14
+- x | date | 15
+- x | date | 16
+- x | date | de 17
+- x | date | 18
+- x | date | 19
+- x | date | 20
+- x | date | 21
+- x | date | den 23
+- x | date | den 25
+- x | date | 26
+- x | date | 27
+- x | date | 28
+- x | date | 29
+- x | date | 30
+- x | date | 30
+- x | date | 31
+- x | date | 1 februarij
+- x | date | 4
+- x | date | den 14
+- x | date | den 15
+- x | date | den 17
+
+## location: 54
+- location | Fludorp
+- x | location | dirgerdam
+- location | enk huijsen
+- location | enk huijsen
+- location | ZWt Zuijden
+- location | de wint NW
+- location | ZN west
+- location | het deck
+- location | de boogh
+- location | de boogh
+- location | de wijnt vant W N W
+- location | de wint vant noorden
+- location | de wint vant NW
+- location | de wint NNW
+- location | noordt wesst
+- location | ZW
+- location | laag
+- location | maer de koolt
+- location | meer de koolt
+- location | hof 72
+- location | de wint ZWZZ
+- location | de wijt ZWZZ
+- location | de wijnt ZWZZ
+- location | de Wijnt ZW
+- location | de windt WZW
+- location | de Wint West
+- location | de wint NWest
+- location | de wint WNW
+- location | WZW
+- location | WZW
+- location | de wint vant WZW
+- location | De wint vant zuijden
+- location | Redelijck
+- location | De wint Caapelde vant Z.W. toot. NW
+- location | De wint vant NOZO
+- location | Zijl
+- location | de wint vant ONO
+- location | ZWtW
+- location | Füer Vaen
+- x | location | Caap Finster
+- location | Vaen
+- x | location | Caap Finster
+- location | OZO
+- location | ZWtW
+- x | location | Caap finster OtN
+- location | de wint vant west
+- x | location | Caap Finster OtN½N
+- location | de wint vant NNO
+- location | ZZO
+- location | Cap.
+- location | NNW
+- location | OZW
+- location | ZOZ
+- x | location | Caap Fincent N.O.

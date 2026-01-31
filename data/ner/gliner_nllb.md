@@ -1,0 +1,411 @@
+# OVasDeLisboa_NLLB_Translated.txt
+## date: 22
+- x | date | April 21st 1748
+- x | date | The 25th
+- date | yesterday
+- x | date | The 26
+- x | date | The 27th D.
+- x | date | The 28th D.
+- x | date | The 29th
+- x | date | The 30th
+- date | yesterday
+- x | date | The 8th D.o
+- x | date | 4 the 9th May 1748
+- x | date | 10th of May
+- x | date | 1748
+- x | date | 11th of May
+- x | date | The 12th of May
+- x | date | The 13th of May 1748
+- x | date | 14th of May
+- x | date | 1748
+- x | date | The 15th of May
+- x | date | The 16th of May
+- date | Wm.
+- x | date | The 17th of May
+
+## location: 47
+- x | location | Lisboa
+- x | location | Sanlucar
+- x | location | Spain
+- x | location | Amsterdam
+- x | location | Holland
+- x | location | Sanlucar
+- location | Sipiones
+- x | location | Almonte
+- x | location | Almonte
+- x | location | Cape St Marys
+- x | location | Cape St Vincent
+- x | location | Albufeira
+- x | location | Albufeira
+- x | location | Albufeira road
+- x | location | Albufeira
+- x | location | Cape Saint Vincent
+- x | location | Lagos
+- x | location | Cape Saint Vincent
+- x | location | Sesimbra Cape
+- location | ye
+- x | location | rock of Lisbon
+- x | location | Cape Espichel
+- x | location | Cape Espichel
+- x | location | Cape Espichel
+- x | location | Cape Espichel
+- location | Vigoe
+- x | location | Lisbon
+- location | N1/2E
+- location | WES
+- x | location | Berlengas
+- location | Vas The Lisboa
+- x | location | Berlengas
+- location | M.T.S.
+- location | Lofty sea
+- location | N.Y.
+- location | N
+- location | N
+- location | North
+- location | N
+- x | location | Bristol
+- x | location | Bristol
+- location | Zenith Dist.
+- location | Deelen
+- location | E. Dist.
+- location | Heary
+- location | Heavy Ram
+- x | location | Soon ye Isle of weight Pore WMt
+
+# LaMadonnaSantissimaRosario_NLLB_Translated.txt
+## date: 42
+- x | date | Friday 24th May 1748
+- date | Saturday
+- x | date | Sunday 26 May 1748
+- x | date | Monday 27th
+- date | today
+- date | Tuesday
+- date | today
+- date | Wednesday
+- date | Thursday
+- x | date | Friday 31st
+- x | date | June 1748
+- date | noon
+- x | date | Sunday 2nd June 1748
+- x | date | Monday 3rd
+- date | Tuesday
+- date | Wednesday
+- x | date | Thursday 6th June 1748
+- x | date | 11th
+- date | Wednesday
+- x | date | Friday 14th June 1748
+- date | Saturday
+- date | Sunday
+- date | today
+- x | date | Monday 17th
+- date | today
+- date | Wednesday
+- x | date | Thursday 20th June 1748
+- date | yesterday
+- x | date | Friday 21st
+- date | yesterday
+- date | yesterday
+- date | Saturday
+- date | today
+- date | today
+- x | date | June 23rd, 1748
+- x | date | 19th
+- date | Monday
+- date | yesterday
+- date | yesterday
+- date | today
+- date | Wednesday
+- x | date | Thursday 27th June 1748
+
+## location: 133
+- x | location | Amsterdam
+- location | La Bandra
+- x | location | Malta
+- x | location | Riviere de St. Lúcar
+- x | location | St. Lucar
+- location | Osso
+- location | ONO
+- location | OSO
+- location | NO
+- location | NO
+- location | ONO
+- location | O
+- location | OSO
+- location | NNO
+- location | Bot Le Como
+- x | location | La Barre de NE de Faro
+- location | SE
+- location | SO
+- location | OSO
+- location | ONO
+- location | Faro
+- x | location | Cape St. Vincent
+- x | location | Cape St. Vincent
+- x | location | Cape Espichel
+- x | location | Setúbal
+- location | Louoye
+- x | location | Cascais
+- location | OSO
+- location | NO
+- location | NONE
+- location | NNE
+- location | NO
+- x | location | Cape Montego
+- location | big Bar Lingue
+- location | OSO
+- location | NO
+- location | NO
+- location | Englois
+- location | Vill
+- x | location | Galis
+- location | Vienna
+- x | location | The City of Conde
+- location | Le monte St.
+- location | Reges
+- x | location | Ville de la Garde
+- location | ENE
+- location | NNO
+- location | Lon La Costa
+- location | Bordeaux
+- location | Brie
+- x | location | Bayonne
+- location | NNO
+- location | Bri
+- x | location | Cape Sillere
+- location | Revoir
+- x | location | bay of Bayonne
+- location | Wales
+- x | location | Bay of Bayonne
+- location | NNO
+- location | NO
+- location | lady Rade
+- x | location | Bayonne
+- location | the island
+- location | The island
+- location | Brasse d'Eau
+- location | the island
+- location | the island
+- location | island
+- location | island
+- location | the island
+- location | NI
+- location | NNO
+- location | Sa Lure
+- location | E
+- location | NNE
+- location | Lon La Coste
+- location | Ris À La Gran Voille
+- x | location | Morres or Monte Laure
+- x | location | Le Cap Finisterre
+- location | NNE
+- location | NNO
+- location | Rive
+- x | location | Le Monte Laure
+- location | ENE
+- location | Governor of Sus
+- location | Le Seu
+- location | Nous Passan
+- location | Eaufon de Sable Et Grave
+- location | Le Village
+- location | Le Bautem
+- location | Monte Laure
+- location | Monte Lore
+- location | N
+- x | location | Cape Finisterre
+- location | N
+- location | N
+- x | location | Cape Finisterre
+- location | SSE
+- location | North Sea
+- location | SSO
+- location | SO
+- location | O
+- location | NO
+- location | SO
+- location | NO
+- location | SO
+- location | SO
+- location | O
+- location | SO
+- location | NO
+- x | location | Cape Finisterre
+- location | SO
+- location | OSO
+- location | O
+- location | NNE
+- location | NE
+- x | location | Sorlingue
+- x | location | Sorlingue
+- location | NNO
+- location | E 1/4 SE
+- location | ESE
+- location | E SE
+- location | SSO
+- location | SO
+- location | E
+- location | E
+- location | Porlanme
+- location | O
+- x | location | St. Elene Point
+- location | Portan
+- x | location | Isle of Vincent
+- x | location | St. Elenne point
+- x | location | Cape of Vebesiers
+
+# StadenStockholm_NLLB_Translated.txt
+## date: 96
+- x | date | Anno 1709
+- x | date | 24th
+- x | date | 25th
+- x | date | 26th
+- x | date | 27th
+- x | date | 28th
+- x | date | 29th
+- x | date | December 1st
+- x | date | 2nd Monday
+- x | date | 4th
+- x | date | 5th
+- x | date | 6th
+- x | date | the 8th
+- x | date | The 9th
+- x | date | 10th
+- x | date | 11th
+- x | date | 12th morning
+- x | date | The 14th
+- x | date | 15th
+- x | date | 16th
+- x | date | 17th
+- x | date | 17th
+- x | date | 17th
+- x | date | 17th
+- x | date | on the 18th
+- x | date | 17th
+- x | date | 18th
+- x | date | 18th
+- x | date | on the 17th
+- x | date | 18th
+- x | date | 18th
+- x | date | 18th
+- x | date | 19th
+- x | date | 18th
+- x | date | 19th
+- x | date | on the 19th
+- x | date | 18th
+- date | eighteenth day
+- x | date | 19th
+- x | date | the 20th
+- x | date | the 21st
+- x | date | 22nd
+- x | date | 23rd
+- x | date | 24th
+- date | Tuesday
+- x | date | 24th
+- x | date | 25
+- x | date | 26
+- x | date | 28
+- x | date | den 29
+- x | date | den 30
+- x | date | der 31
+- x | date | 1710
+- x | date | the 2nd
+- x | date | the 3rd
+- x | date | the 4th
+- x | date | the 5th
+- x | date | the 6th
+- date | The 7th day of the 7th month
+- date | the 8th day of the 9th month
+- date | the 10th day of the same month
+- date | the 11th day of the 11th month
+- date | the day before the 7th month
+- date | the day before the 7th month
+- date | the day before the 7th month
+- date | the day before the 8th month
+- date | day before the 9th month
+- date | day before the 10th month
+- date | day before the 11th month
+- date | day before the 11th month
+- date | day before the 11th month
+- date | day before the 11th month
+- date | day before the 11th month
+- date | day before the 11th month
+- date | day before the 11th month
+- date | day before the 11th
+- date | the 11th
+- date | the 11th
+- date | the 11th
+- date | the 11th
+- date | the 11th
+- x | date | The 14th
+- x | date | the 15th
+- x | date | the 16th
+- x | date | The 17th
+- x | date | The 18th
+- x | date | 19th
+- x | date | 22nd
+- x | date | 23rd
+- x | date | 25th
+- x | date | The 26th
+- x | date | the 27th
+- x | date | 31st
+- x | date | The 14th
+- x | date | the 15th
+- x | date | the 17th
+
+## location: 57
+- location | Jordenaal
+- location | Fludorp
+- x | location | dirgerdam
+- location | ZWZ
+- location | WZW
+- location | West
+- location | cabin
+- location | deck
+- location | deck
+- location | port
+- location | Trent
+- location | Trent
+- location | west
+- location | high ground
+- location | west
+- location | Trent ten
+- location | ZWZZ
+- location | Zliter Quam
+- location | harbour
+- location | Wint West
+- location | Forth lock
+- location | Lentze
+- location | NWest
+- location | WWW
+- location | WNW
+- location | ZWtW
+- location | NZW
+- location | anderluk
+- location | West
+- location | West
+- location | the W
+- location | the W
+- location | the WNW
+- location | the W
+- location | the West
+- location | the W
+- location | coast
+- location | coast
+- location | coast
+- location | coast
+- location | Eijlandt
+- location | sea
+- location | sea
+- location | dir Zyden
+- x | location | Cap Finster
+- x | location | Cape Finster
+- location | Zuijden
+- location | ZWtW
+- location | Caap
+- location | OtN
+- x | location | ZWZZ Caap Finster
+- location | NNO
+- x | location | ZWZZ Caap Finster
+- x | location | Cape Fintzent
+- x | location | Cap Fincent
+- location | N.O.
+- location | Mis Mattijs

@@ -1,0 +1,296 @@
+# OVasDeLisboa_NLLB_Translated.txt
+## LOC: 8
+- x | LOC | Almonte
+- x | LOC | Almonte
+- x | LOC | Cape St Vincent
+- x | LOC | Cape Saint Vincent
+- x | LOC | Cape Saint Vincent
+- x | LOC | Cape Espichel
+- LOC | North
+- LOC | South
+
+## GPE: 27
+- x | GPE | Lisboa
+- x | GPE | Spain
+- x | GPE | Amsterdam
+- x | GPE | Holland
+- GPE | Sipiones
+- GPE | SW
+- GPE | North
+- GPE | NW
+- x | GPE | Albufeira
+- x | GPE | Albufeira
+- x | GPE | Albufeira
+- x | GPE | Albufeira
+- GPE | NE
+- x | GPE | Lagos
+- x | GPE | Sesimbra Cape
+- x | GPE | Lisbon
+- x | GPE | Cape Espichel
+- x | GPE | Cape Espichel
+- x | GPE | Lisbon
+- GPE | NW
+- x | GPE | Lisbon
+- GPE | R.M.T.S.
+- GPE | SW
+- GPE | M.S.
+- GPE | Heary
+- GPE | Spope
+- x | GPE | Norway
+
+## DATE: 25
+- x | DATE | April 21st 1748
+- x | DATE | 22d
+- DATE | 36n 44 ye
+- DATE | yesterday
+- DATE | yesterday
+- x | DATE | 29th
+- DATE | this day
+- x | DATE | May ye first
+- DATE | 2d D.o
+- DATE | yesterday
+- DATE | yesterday
+- DATE | 4
+- x | DATE | May 1748
+- DATE | May
+- DATE | yesterday
+- DATE | 27th 30 Ã ̃ Declinat
+- DATE | Yesterday
+- DATE | 1748
+- DATE | 28Â
+- DATE | 18 ' '
+- x | DATE | The 15th of May
+- DATE | yesterday
+- x | DATE | The 16th of May
+- DATE | yesterday
+- DATE | yesterday
+
+LaMadonnaSantissimaRosario_NLLB_Translated.txt
+# LOC: 20
+- LOC | Andes
+- LOC | North
+- x | LOC | Cape St. Vincent
+- LOC | South
+- x | LOC | the Cape Espichel
+- x | LOC | the Gulf of Lis-
+- x | LOC | the Cape Montego
+- x | LOC | the Bay of Bayonne
+- LOC | the North Pass
+- x | LOC | Cape Finisterre
+- x | LOC | Cape Finisterre Resides
+- LOC | North Sea
+- LOC | South
+- LOC | Places Latitude
+- x | LOC | Cape Finisterre
+- LOC | Places Latitude
+- LOC | South
+- LOC | Portan
+- LOC | North
+- x | LOC | Cape
+
+## GPE: 22
+- x | GPE | Amsterdam
+- GPE | La Bandra
+- x | GPE | Malta
+- GPE | NE
+- x | GPE | St. Lucar
+- x | GPE | Cascais
+- GPE | Vienna
+- GPE | NE
+- GPE | The City of
+- GPE | Bordeaux
+- x | GPE | Bayonne
+- GPE | Wales
+- x | GPE | Bayonne
+- GPE | NE
+- GPE | us
+- GPE | NE
+- GPE | NE
+- GPE | NNE
+- x | GPE | Monte Laure
+- x | GPE | Monte Lore
+- GPE | NNE
+- GPE | NE
+
+## DATE: 87
+- x | DATE | Friday 24th
+- x | DATE | May 1748
+- x | DATE | Sunday 26 May 1748
+- DATE | yesterday
+- DATE | today
+- x | DATE | Monday 27th of this morning
+- DATE | yesterday
+- DATE | today
+- x | DATE | Tuesday 28th
+- DATE | today
+- DATE | The day before
+- DATE | the day of today
+- x | DATE | Wednesday 29th
+- DATE | today
+- x | DATE | Thursday 30th
+- x | DATE | Friday 31st
+- DATE | yesterday
+- DATE | today
+- DATE | yesterday
+- DATE | today
+- x | DATE | Sunday 2nd June 1748
+- DATE | yesterday
+- DATE | today
+- DATE | yesterday
+- DATE | today
+- DATE | 41d 33
+- x | DATE | Monday 3rd
+- DATE | yesterday
+- DATE | today
+- x | DATE | Tuesday 4th
+- DATE | yesterday
+- DATE | today
+- DATE | today
+- x | DATE | Wednesday 5th
+- DATE | yesterday
+- DATE | today
+- x | DATE | Thursday 6th June 1748
+- DATE | yesterday
+- x | DATE | Wednesday 12th
+- x | DATE | Friday 14th June 1748
+- x | DATE | Saturday 15th
+- x | DATE | Sunday 16th of this month
+- DATE | yesterday
+- DATE | today
+- x | DATE | Monday 17th
+- DATE | yesterday
+- DATE | today
+- x | DATE | Wednesday 19th
+- DATE | 8 o'clock
+- x | DATE | Thursday 20th June 1748
+- DATE | yesterday
+- DATE | today
+- DATE | yesterday
+- DATE | today
+- x | DATE | Friday 21st
+- DATE | yesterday
+- DATE | yesterday
+- DATE | today
+- x | DATE | Saturday 22nd
+- DATE | yesterday
+- DATE | today
+- DATE | yesterday
+- DATE | today
+- x | DATE | Sunday, June 23rd, 1748
+- DATE | yesterday
+- DATE | today
+- DATE | the 19th
+- DATE | today
+- x | DATE | 8d 25th Monday 24th
+- DATE | yesterday
+- DATE | today
+- DATE | yesterday
+- DATE | today
+- DATE | 10 35th
+- DATE | 5 and a half
+- x | DATE | 25th of the month
+- DATE | yesterday
+- DATE | today
+- DATE | yesterday
+- DATE | today
+- DATE | two days later
+- x | DATE | Wednesday 26th of this month
+- DATE | yesterday
+- DATE | today
+- x | DATE | Thursday 27th June 1748
+- DATE | yesterday
+- DATE | today
+
+# StadenStockholm_NLLB_Translated.txt
+## LOC: 3
+- LOC | West
+- LOC | W
+- x | LOC | the Cape Fintzent
+
+## GPE: 12
+- GPE | Jordenaal
+- GPE | NW
+- GPE | Trent
+- GPE | Lentze
+- GPE | korta
+- GPE | WZW
+- GPE | Eijlandt
+- GPE | Cou
+- x | GPE | Cape Finster
+- GPE | us
+- x | GPE | Cap Fincent
+- GPE | N.O.
+
+## DATE: 72
+- x | DATE | the 24th
+- x | DATE | the 27th
+- x | DATE | 29th
+- x | DATE | December 1st
+- x | DATE | the 2nd
+- DATE | Monday
+- DATE | winter
+- x | DATE | the 10th
+- x | DATE | the 15th
+- x | DATE | the 16th
+- x | DATE | the 17th
+- x | DATE | the 17th
+- x | DATE | the 17th
+- x | DATE | the 17th
+- x | DATE | the 18th
+- x | DATE | the 17th
+- x | DATE | the 18th
+- x | DATE | the 18th
+- x | DATE | the 17th
+- x | DATE | the 18th
+- x | DATE | the 18th
+- x | DATE | the 18th
+- x | DATE | the 19th
+- x | DATE | the 18th
+- x | DATE | the 19th
+- x | DATE | the 19th
+- x | DATE | the 18th
+- DATE | the eighteenth day
+- DATE | the day
+- x | DATE | the 19th
+- x | DATE | the 22nd
+- x | DATE | the 23rd
+- DATE | Tuesday
+- DATE | the day
+- DATE | WNW 27
+- x | DATE | The 1st of January
+- DATE | a very cold day
+- DATE | the 8th day of the 9th month
+- DATE | the 10th day of the same month
+- DATE | the 11th day of the 11th month
+- DATE | the day before the 7th month
+- DATE | the day before the 7th month
+- DATE | the day before the 7th month
+- DATE | the day before the 8th month
+- DATE | the day before the 9th month
+- DATE | the day before the 10th month
+- DATE | the day before the 11th month
+- DATE | the day before the 11th month
+- DATE | the day before the 11th month
+- DATE | the day before the 11th month
+- DATE | the day before the 11th month
+- DATE | the day before the 11th month
+- DATE | the day before the 11th month
+- DATE | the day before the 11th month
+- DATE | the day before the 11th month
+- DATE | the day before the 11th month
+- DATE | the day before the 11th month
+- DATE | the day before the 11th month
+- DATE | the day before the 11th month
+- DATE | the day
+- x | DATE | the 13 The 14th
+- DATE | the day
+- x | DATE | the 23rd
+- x | DATE | the 25th
+- DATE | all two days
+- DATE | OtNÂ1⁄2N 7 1Â1⁄2 miles
+- DATE | the 31st
+- DATE | OtNÂ1⁄2N 7 1Â1⁄2 miles
+- DATE | the previous day
+- DATE | the previous day
+- DATE | the previous day
+- DATE | two and a half hours

@@ -1,0 +1,351 @@
+# OVasDeLisboa_Mistral_Translated.txt
+## date: 21
+- x | date | April 21st, 1748
+- x | date | 24th
+- x | date | 25th
+- date | yesterday
+- x | date | 26th
+- x | date | 27th
+- x | date | 28th
+- x | date | 29th
+- x | date | 30th
+- x | date | May 1st
+- x | date | 8
+- x | date | 10
+- x | date | 9th May 1748
+- x | date | 10th of May 1748
+- date | May
+- x | date | 12th of May
+- x | date | 13th of May 1748
+- x | date | 14th of May 1748
+- x | date | 15th of May
+- x | date | 16th of May
+- x | date | 17th of May
+
+## location: 42
+- x | location | Lisboa
+- x | location | Sanlucar
+- x | location | Spain
+- x | location | Amsterdam
+- x | location | Holland
+- x | location | Sanlucar
+- x | location | Almonte
+- x | location | Almonte
+- x | location | Faro Bar
+- x | location | Cape St. Mary's
+- x | location | Cape St. Vincent
+- x | location | Albufeira
+- x | location | Albufeira
+- x | location | Albufeira road
+- x | location | Albufeira
+- x | location | Cape Saint Vincent
+- x | location | Lagos
+- x | location | Cape Saint Vincent
+- x | location | Sesimbra
+- location | Cape
+- x | location | rock of Lisbon
+- x | location | Cape Espichel
+- x | location | Cape Espichel
+- x | location | Cape Espichel
+- x | location | Cape Espichel
+- location | Vigo
+- x | location | Lisbon
+- x | location | Berlengas
+- location | NESN
+- x | location | Berlengas
+- location | N
+- x | location | Bristol
+- x | location | Bristol
+- location | M.S.
+- location | Silly bears
+- x | location | Isle of Wight
+- x | location | Isle of Wight
+- x | location | Norway
+- location | Foy
+- x | location | Wight
+- location | WNW
+- location | Minstones
+
+# LaMadonnaSantissimaRosario_Mistral_Translated.txt
+## date: 41
+- x | date | May 24, 1748
+- x | date | May 25, 1748
+- x | date | May 26, 1748
+- x | date | May 27, 1748
+- x | date | May 28, 1748
+- x | date | May 29, 1748
+- x | date | May 30, 1748
+- x | date | May 31, 1748
+- x | date | June 1, 1748
+- x | date | June 2, 1748
+- x | date | June 3, 1748
+- x | date | June 4, 1748
+- x | date | June 5, 1748
+- x | date | June 6, 1748
+- x | date | June 11, 1748
+- x | date | June 12, 1748
+- date | Friday
+- x | date | June 14, 1748
+- x | date | June 15, 1748
+- x | date | June 16, 1748
+- x | date | June 17, 1748
+- x | date | June 19, 1748
+- x | date | June 20, 1748
+- x | date | June 21, 1748
+- date | today
+- date | Saturday
+- x | date | June 22, 1748
+- date | yesterday
+- x | date | June 23, 1748
+- x | date | 19th of the said month
+- x | date | June 24, 1748
+- date | yesterday
+- date | today
+- date | 5:30
+- x | date | June 25, 1748
+- date | yesterday
+- date | noon
+- date | today
+- date | noon
+- x | date | June 26, 1748
+- x | date | June 27, 1748
+
+## location: 91
+- x | location | Amsterdam
+- location | La Bandra
+- location | Nostre Dame du Rosere
+- x | location | Malta
+- x | location | River of St. Lucar
+- x | location | bar of St. Lucar
+- location | arenas goedes
+- location | SSE
+- location | N
+- location | N
+- location | SW
+- location | SSE
+- location | NW
+- location | Lepel road
+- location | W 1/4 NW
+- location | NNW
+- x | location | NE bar of Faro
+- location | SE
+- location | ESE
+- location | SE
+- x | location | Faro
+- x | location | Cape St. Vincent
+- x | location | Cape St. Vincent
+- x | location | Cape Espichel
+- x | location | Setúbal
+- x | location | Gulf of Lis- bon
+- x | location | Cascais
+- x | location | Cape Montego
+- location | NNE
+- x | location | Galis
+- location | Vienne
+- x | location | Conde
+- location | Monte St.
+- location | Reges
+- location | La Garde
+- x | location | Bayonne
+- x | location | La Garde
+- x | location | Cape Sillere
+- x | location | Bayonne of Galise
+- location | Bay
+- x | location | Bayonne
+- x | location | Bayonne
+- location | land of E
+- location | island
+- location | the island
+- location | the island
+- location | island
+- location | island
+- location | Lan se
+- location | island
+- location | island
+- location | Sa Lure
+- x | location | Moures or Monte Laure
+- x | location | Cape Finisterre
+- x | location | Monte Laure
+- location | Laure
+- location | Monte Lore
+- location | Lesison
+- location | Sache
+- x | location | Cape Finisterre
+- location | N 1/4 NW
+- x | location | Cape Finisterre
+- location | SSE
+- location | N
+- location | N
+- location | N 1/4 NE
+- location | NE
+- x | location | Cape Finisterre
+- location | SW
+- location | W
+- x | location | SSW of Scilly
+- x | location | Scilly Islands
+- location | NNW
+- location | SW
+- location | SSW
+- location | S
+- location | ESE
+- location | E
+- location | E
+- location | S
+- location | SSW
+- location | SW
+- location | W
+- location | W
+- location | W
+- x | location | St. Elene Point
+- location | Portan
+- x | location | Vincent Island
+- x | location | St. Elene Point
+- x | location | Cape Vebesiers
+- location | E
+
+# StadenStockholm_Mistral_Translated.txt
+## date: 51
+- x | date | Anno 1709
+- x | date | 18th of November
+- x | date | 23rd
+- x | date | 24th
+- x | date | 25th
+- x | date | 26th
+- x | date | 27th
+- x | date | 28th
+- x | date | 29th
+- x | date | 1st of December
+- x | date | 3rd
+- x | date | On the 4th
+- x | date | On the 5th
+- x | date | On the 6th
+- x | date | On the 7th
+- x | date | 8th
+- x | date | 9th
+- x | date | On the 10th
+- x | date | On the 11th
+- x | date | On the 12th
+- x | date | 13th
+- x | date | 14th
+- x | date | 15th
+- x | date | 16th
+- x | date | 17th
+- x | date | 18th
+- x | date | 19th
+- x | date | 20th
+- x | date | 21st
+- x | date | 22nd
+- x | date | 23rd
+- x | date | 23
+- x | date | 24
+- x | date | 24th
+- x | date | 25th
+- x | date | 26th
+- x | date | 27th
+- x | date | 30
+- x | date | 31
+- x | date | 1 January
+- date | 7
+- x | date | 7
+- x | date | 8th
+- x | date | 9th
+- x | date | 10th
+- x | date | 13
+- x | date | 14
+- x | date | 18
+- x | date | 19
+- x | date | 29
+- x | date | 1 February
+
+## location: 91
+- location | Jordenaal
+- location | Fludorp
+- x | location | Dirgerdam
+- location | SWZ
+- location | WZW
+- location | ZN
+- location | snagts
+- location | the west
+- location | deck
+- location | deck
+- location | pipe
+- location | pipe
+- location | Decks
+- location | W N W
+- location | buijg
+- location | buijen
+- location | haag
+- location | teesen toote gan
+- location | ZW
+- location | west
+- location | west
+- location | west side
+- location | ZWZW
+- location | ZZW
+- location | ZWZZ
+- location | ZWZZ
+- location | ZWZZ
+- location | ZWZZ
+- location | WZW
+- location | ZW
+- location | Zlijter
+- location | ZW
+- location | Voor sloot
+- location | Lentze
+- location | Dingsdag
+- location | WWW
+- location | WNW
+- location | ZWtW
+- location | NZW
+- location | WSW
+- location | West
+- location | West
+- location | WSW
+- location | WSW
+- location | WSW
+- location | Z
+- location | ZZO
+- location | Z
+- location | ZZO
+- location | NOZO
+- location | ONO
+- location | ZWtW
+- location | ZWtW
+- location | Singel NtW
+- location | WZW
+- location | WZW
+- location | us
+- location | WtZ
+- location | us
+- location | ZtW
+- location | WZW
+- location | WZW
+- location | ZWtW
+- location | ZZO
+- location | ZWtW
+- location | ZWZW
+- location | Cape Finisterre
+- location | ZOtO
+- x | location | Cape Finisterre
+- x | location | Cape Finisterre
+- location | ZWtW
+- location | ZWtW
+- x | location | Cape Finisterre
+- x | location | Cape Finisterre
+- location | OtN½N
+- location | NNO
+- location | ZZO
+- location | Cape
+- location | OTS
+- location | ZZO
+- location | ZZO
+- location | ZZO
+- x | location | Cape Fintzent
+- x | location | Cape Fincent N.O.
+- location | OtZ
+- x | location | Cadiz
+- location | Same
+- location | Same
+- location | PH
+- location | Mis Mattijs
+- location | Zayeno

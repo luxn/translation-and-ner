@@ -1,0 +1,241 @@
+# OVasDeLisboa
+## Locations 34
+- Sanlucar
+- spain
+- Amsterdam
+- Holland
+- Sanlucar
+- Almonte
+- Almonte
+- Cape St Marys
+- Cape St. Vincent
+- Albufeira
+- Albufeira
+- Albufeira
+- Sanlucar
+- Amsterdam
+- Albufeira
+- Cape Saint Vincent
+- Lagos
+- Cape Saint Vincent
+- Sesimbra Cape
+- Lisbon
+- Cape Espichel
+- Cape Espichel
+- Cape Espichel
+- Cape Espichel
+- Lisbon
+- Lisbon
+- Berlengas
+- Lisboa
+- Berlengas
+- Bristol
+- Bristol
+- Isle of weight
+- Isle of wight
+- Norway
+- Isle of weight
+
+## Dates 29
+- April the 21.st 1748
+- The 22.d D.
+- The 23d D.
+- The 24th D.
+- the 25th Ditto
+- The 26
+- y.e 27th D.
+- The 28th D.
+- The 29th
+- The 30th
+- May ye first
+- ye 2d D.o
+- the 3d D.o
+- The 4th D.o
+- The 5th D.o
+- The 6th Ditto
+- The 7th Ditto
+- The 8th D.o
+- 9th May 1748
+- 10th of may
+- 1748
+- The 11th of May
+- 12th of May
+- 13th of May 1748
+- 14th of May
+- 1748
+- 15th of May
+- The 16th. of May
+- 17th of May
+
+# Staden Stockholm
+
+## Locations 8
+- dirgerdam
+- Caap Finster
+- Caap Finster
+- Caap finster
+- Caap Finster
+- Caap Fintzent
+- Caap Fincent
+- Cadia [Cadiz]
+
+## Dates 85
+- Anno 1709 den den 18. Nbr:
+- Den 21 dito
+- den 23 dito
+- den 24
+- den 25
+- den 26
+- den 27
+- den 28
+- den 29
+- den 30
+- den 1 december
+- den 2
+- den 3
+- den 4
+- den 5
+- den 6
+- den 7
+- den 8
+- den 9
+- den 10
+- den 11
+- Den 12
+- Den 13
+- Den 14
+- den 15
+- den 16
+- Den 17
+- den 18
+- Den 19
+- den 20
+- den 21
+- den 22
+- den 23
+- Dingsdag den 24
+- 25
+- 26
+- 27
+- 28
+- den 29
+- den 30
+- der 31
+- Anno 1710
+- den 1 Januari
+- den 2
+- den 3
+- den 4
+- den 5
+- den 6
+- den 7
+- den 7
+- 8en
+- 9en
+- 10en
+- den 11
+- den 12
+- den 13
+- den 14
+- den 15
+- de 16
+- de 17
+- de 18
+- den 19
+- den 20
+- den 21
+- den 22
+- den 23
+- de 24
+- den 25
+- den 26
+- den 27
+- 28
+- 29
+- den 30
+- den 30
+- den 31
+- de 1 februarij
+- den 2
+- Den 3
+- den 4
+- den 5
+- den 12
+- 13
+- den 14
+- den 15
+- den 17
+
+# Rosario
+
+## Locations 37
+- Amsterdam
+- Malte
+- St. Lúcar
+- St. Lúcar
+- la rade Lepel
+- Faro
+- Faro
+- Cap St. Vincent.
+- Cap St. Vincent
+- Cap Espichel
+- Setúbal 
+- Golfe de Lis-bon
+- pointe de Cascais
+- Cap Montego
+- Galis
+- Ville de Conde
+- Le monte St. to Reges ou Ville de la Garde
+- Bayonne
+- Garde
+- Cap Sillere
+- rade ou baie de Bayonne de Galise
+- la Baie de Bayonne
+- Rade de Bayonne
+- Monte Laure
+- Cap Finisterre
+- Monte Laure
+- rade de monte Laure
+- les îsles de monte Lore 
+- Cap Finisterre
+- Cap Finisterre
+- Cap Finisterre
+- Sorlingue
+- Sorlingue
+- Pointe St. Elene
+- l'îsle de Vincent
+- pointe St. Elenne
+- Cap de Vebesiers
+
+
+## Dates 30
+- Vendredi 24me May 1748
+- Samedi 25me du dit
+- Dimanche 26 May 1748
+- Lundi 27me du dit
+- Mardi 28e du dit
+- Mecredi 29me du dit
+- Jeudi 30me du dit
+- Vendredi 31me du dit
+- Samedi premier juin 1748
+- Dimanche 2me Juin 1748
+- Lundi 3me du dit
+- Mardi 4me du dit
+- Mercredi 5me du dit
+- Jeudi 6me Juin 1748
+- Mardy 11me du dit
+- Mercredi 12me du dit
+- Vendredi 14me Juin 1748
+- Samedi 15me du dit
+- Dimanche 16me du dit
+- Lundi 17me du dit
+- Mercredi 19me du dit
+- Jeudi 20me Juin 1748
+- Vendredi 21me du dit
+- Samedi 22me du dit
+- Dimanche 23me Juin 1748
+- Depuis le 19me du dit
+- Lundi 24me du dit
+- Mardy 25me du dit
+- Mercredi 26me du dit
+- Jeudi 27me du Juin 1748

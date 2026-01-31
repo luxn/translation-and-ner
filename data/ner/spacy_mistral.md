@@ -1,0 +1,278 @@
+# OVasDeLisboa_Mistral_Translated.txt
+## LOC: 12
+- x | LOC | Almonte
+- x | LOC | Almonte
+- x | LOC | Cape St. Vincent
+- LOC | North
+- LOC | North
+- x | LOC | Cape Saint Vincent
+- x | LOC | Cape Saint Vincent
+- LOC | Cape
+- x | LOC | Cape Espichel
+- x | LOC | Cape Espichel
+- LOC | South
+- LOC | South
+
+## GPE: 25
+- x | GPE | Lisboa
+- x | GPE | Spain
+- x | GPE | Amsterdam
+- x | GPE | Holland
+- GPE | SW
+- GPE | North
+- GPE | NW
+- x | GPE | Albufeira
+- x | GPE | Albufeira
+- x | GPE | Albufeira
+- x | GPE | Albufeira
+- GPE | NE
+- x | GPE | Lagos
+- GPE | NW
+- x | GPE | Lisbon
+- x | GPE | Cape Espichel ESE
+- x | GPE | Cape Espichel
+- x | GPE | Lisbon
+- x | GPE | Lisbon
+- GPE | R.M.T.S.
+- x | GPE | Bristol
+- x | GPE | Bristol
+- GPE | SW
+- GPE | M.S.
+- x | GPE | Norway
+
+## DATE: 19
+- x | DATE | April 21st, 1748
+- DATE | yesterday
+- DATE | yesterday
+- x | DATE | 30th This day
+- x | DATE | May 1st
+- DATE | yesterday
+- DATE | yesterday
+- DATE | 7 yesterday
+- x | DATE | May 1748
+- x | DATE | May 1748
+- DATE | yesterday
+- x | DATE | May 1748
+- DATE | Yesterday
+- x | DATE | May 1748
+- DATE | three quarter
+- DATE | 18°45'
+- DATE | yesterday
+- x | DATE | 16th of May
+- DATE | yesterday
+
+# LaMadonnaSantissimaRosario_Mistral_Translated.txt
+## LOC: 14
+- x | LOC | the River of St. Lucar
+- x | LOC | Cape St. Vincent
+- x | LOC | Cape St. Vincent
+- x | LOC | the Cape Espichel
+- x | LOC | the Gulf of Lis- bon
+- x | LOC | Cape Montego
+- x | LOC | the Bay of Bayonne
+- x | LOC | Cape Finisterre
+- LOC | W
+- LOC | W
+- LOC | Portan
+- x | LOC | Vincent Island
+- LOC | North
+- LOC | Cape
+
+## GPE: 44
+- x | GPE | Amsterdam
+- GPE | La Bandra
+- x | GPE | Malta
+- x | GPE | St. Lucar
+- GPE | NW
+- GPE | NW
+- GPE | SW
+- x | GPE | Faro
+- x | GPE | Faro
+- GPE | NW
+- x | GPE | Cascais
+- GPE | NW
+- GPE | SW
+- GPE | NW
+- GPE | NE
+- x | GPE | Monte St.
+- x | GPE | La Garde
+- x | GPE | Bayonne
+- x | GPE | Bayonne
+- GPE | NW
+- x | GPE | Bayonne
+- GPE | NW
+- GPE | NE
+- GPE | NW
+- GPE | NW
+- GPE | NW
+- GPE | NW
+- x | GPE | Monte Lore
+- GPE | NW
+- GPE | SW
+- GPE | SW
+- GPE | SW
+- GPE | SW
+- GPE | NW
+- GPE | SW
+- GPE | NE
+- GPE | NW
+- x | GPE | Scilly
+- x | GPE | the Scilly Islands
+- GPE | SW
+- GPE | NW
+- GPE | SW
+- GPE | SW
+- GPE | NW
+
+## DATE: 91
+- x | DATE | Friday, May 24, 1748
+- DATE | Saturday
+- x | DATE | May 25, 1748
+- x | DATE | Sunday, May 26, 1748
+- DATE | yesterday
+- DATE | today
+- DATE | Monday
+- x | DATE | May 27, 1748
+- DATE | yesterday
+- DATE | today
+- DATE | Tuesday
+- x | DATE | May 28, 1748
+- DATE | yesterday
+- DATE | today
+- DATE | the day before
+- x | DATE | Wednesday, May 29, 1748
+- DATE | yesterday
+- DATE | today
+- DATE | Thursday
+- x | DATE | May 30, 1748
+- DATE | yesterday
+- DATE | Friday
+- x | DATE | May 31, 1748
+- DATE | yesterday
+- DATE | today
+- x | DATE | Saturday, June 1, 1748
+- DATE | yesterday
+- DATE | today
+- DATE | 7 leagues
+- x | DATE | Sunday, June 2, 1748 Since
+- DATE | yesterday
+- DATE | today
+- DATE | yesterday
+- DATE | today
+- DATE | 41d 33
+- x | DATE | Monday, June 3, 1748
+- DATE | yesterday
+- DATE | today
+- x | DATE | Tuesday, June 4, 1748
+- DATE | yesterday
+- DATE | today
+- x | DATE | Wednesday, June 5, 1748 Since
+- DATE | yesterday
+- DATE | today
+- x | DATE | Thursday, June 6, 1748 Since
+- DATE | yesterday
+- x | DATE | Tuesday, June 11, 1748
+- x | DATE | Wednesday, June 12, 1748
+- x | DATE | Friday, June 14, 1748
+- x | DATE | Saturday, June 15, 1748
+- x | DATE | Sunday, June 16, 1748
+- DATE | yesterday
+- x | DATE | Monday, June 17, 1748 Since
+- DATE | yesterday
+- DATE | today
+- x | DATE | Wednesday, June 19, 1748
+- x | DATE | Thursday, June 20, 1748
+- DATE | yesterday
+- DATE | today
+- DATE | yesterday
+- DATE | today
+- DATE | 43d 51
+- DATE | the same 8d 0.0
+- x | DATE | Friday, June 21, 1748
+- DATE | yesterday
+- x | DATE | Saturday, June 22, 1748
+- DATE | yesterday
+- DATE | today
+- DATE | yesterday
+- DATE | today
+- x | DATE | Sunday, June 23, 1748
+- DATE | yesterday
+- DATE | today
+- DATE | the 19th of the said month
+- x | DATE | Monday, June 24, 1748
+- DATE | yesterday
+- DATE | today
+- DATE | yesterday
+- DATE | today
+- x | DATE | Tuesday, June 25, 1748
+- DATE | yesterday
+- DATE | today
+- DATE | yesterday
+- DATE | today
+- x | DATE | Wednesday, June 26, 1748
+- DATE | yesterday
+- DATE | today
+- DATE | NW
+- x | DATE | Thursday, June 27, 1748
+- DATE | yesterday
+- DATE | today
+
+# StadenStockholm_Mistral_Translated.txt
+## LOC: 10
+- LOC | west north
+- LOC | South
+- LOC | West
+- LOC | west north
+- LOC | West
+- LOC | ZtW
+- x | LOC | Cape Finisterre
+- x | LOC | Cape
+- x | LOC | the Cape Fintzent
+- x | LOC | Cape Fincent N.O.
+
+## GPE: 10
+- GPE | Jordenaal
+- GPE | SW
+- GPE | korta
+- GPE | SW
+- GPE | Z.W.
+- GPE | NW
+- GPE | WZW
+- GPE | ZWtW
+- GPE | us
+- x | GPE | Cadiz
+
+## DATE: 33
+- x | DATE | the 18th of November
+- x | DATE | the 21st of the same
+- x | DATE | the 23rd of the same
+- x | DATE | the 24th
+- x | DATE | the 25th in the morning
+- x | DATE | the 26th
+- x | DATE | the 27th
+- x | DATE | the 28th in the morning
+- x | DATE | the 29th
+- x | DATE | the 1st of December
+- x | DATE | the 2nd
+- x | DATE | the 12th in the morning
+- x | DATE | the 14th
+- x | DATE | the 18th of the same in the
+- DATE | before day
+- x | DATE | the 19th
+- x | DATE | the 20th
+- x | DATE | the 21st
+- x | DATE | the 22nd
+- x | DATE | the 23rd
+- DATE | that day
+- x | DATE | the 25th
+- x | DATE | the 27th
+- x | DATE | Year 1710
+- x | DATE | 1 January
+- x | DATE | the 8th, 9th,
+- DATE | all days
+- DATE | 45 deg
+- DATE | all two days
+- DATE | the day
+- DATE | 39 deg
+- x | DATE | 1 February
+- DATE | 38 deg 28

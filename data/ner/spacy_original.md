@@ -1,0 +1,337 @@
+# HCA_32_157_22_OVasDeLisboa.txt
+
+## LOC: 11
+- x | LOC | Sanlucar
+- x | LOC | Almonte
+- LOC | North
+- x | LOC | Almonte
+- LOC | North
+- x | LOC | Cape Saint Vincent
+- x | LOC | Cape Saint Vincent
+- x | LOC | Cape Espichel
+- LOC | North
+- LOC | West
+- LOC | South
+
+## GPE: 29
+- x | GPE | Lisboa
+- x | GPE | spain
+- x | GPE | Amsterdam
+- x | GPE | Holland
+- GPE | Sipiones
+- GPE | SW
+- x | GPE | St Marys
+- GPE | NW
+- GPE | Cape
+- x | GPE | Albufeira
+- x | GPE | Albufeira
+- x | GPE | Albufeira
+- x | GPE | Albufeira
+- GPE | NE
+- x | GPE | Lagos
+- x | GPE | Lisbon
+- x | GPE | Cape Espichel
+- x | GPE | Cape Espichel
+- x | GPE | Lisbon
+- GPE | NW
+- x | GPE | Lisbon
+- GPE | Louis
+- GPE | R.M.T.S.
+- GPE | SW
+- GPE | M.S.
+- GPE | SW
+- GPE | Heary
+- GPE | Spope
+- x | GPE | Norway
+
+## DATE: 21
+- DATE | April
+- DATE | 36n 44 ye
+- x | DATE | 23d
+- DATE | yesterday
+- DATE | yesterday
+- x | DATE | 29th
+- DATE | This day
+- x | DATE | May ye first
+- DATE | yesterday
+- DATE | yesterday
+- DATE | 7 yesterday
+- x | DATE | 4 the 9th May 1748
+- x | DATE | 1748
+- DATE | yesterday
+- x | DATE | 27th 30
+- x | DATE | May 1748
+- DATE | Yesterday
+- DATE | 9° 45'
+- x | DATE | 1748
+- x | DATE | the 15th of May
+- DATE | yesterday
+
+# HCA_32_131_1A_LaMadonnaSantissimaRosario.txt
+## LOC: 210
+- x | LOC | Amsterdam
+- LOC | La Bandra
+- x | LOC | Malte
+- x | LOC | Riviere de St. Lúcar
+- LOC | NE
+- x | LOC | St. Lucar
+- LOC | voillé
+- LOC | andes
+- LOC | Nord
+- LOC | arenes goedes avons restet
+- LOC | SO
+- LOC | ONO
+- LOC | NO
+- LOC | N
+- LOC | SO
+- LOC | NO
+- LOC | NO 1/4 O
+- LOC | Plat
+- LOC | Nord
+- LOC | S
+- LOC | Brasses
+- LOC | S
+- LOC | SO
+- LOC | O
+- LOC | ONO
+- x | LOC | Faro
+- LOC | Ver
+- LOC | ONO
+- LOC | NO ¼ O
+- LOC | ¼ NO
+- LOC | NNE 1
+- x | LOC | Le Cap St. Vincent
+- LOC | SE
+- LOC | E
+- LOC | NE
+- LOC | N
+- LOC | O
+- LOC | ONO
+- LOC | NO
+- LOC | N
+- LOC | E
+- x | LOC | Cap St. Vincent
+- LOC | Sud
+- LOC | SO
+- LOC | ONO
+- LOC | mer de NO
+- LOC | NNE
+- LOC | NNO
+- x | LOC | Cap Espichel
+- x | LOC | Setúbal
+- LOC | SO
+- LOC | O
+- LOC | ONO
+- LOC | Louoye
+- x | LOC | Golfe de Lis-bon
+- x | LOC | Cascais
+- LOC | Lieux Samedi
+- LOC | mer de NO
+- LOC | N
+- LOC | N¼NE
+- LOC | NNE
+- LOC | NO
+- x | LOC | Cap Montego
+- LOC | ENE
+- LOC | SO
+- LOC | mer de NO
+- LOC | N
+- LOC | N4¼ NE
+- LOC | NO
+- LOC | Nord
+- x | LOC | Galis
+- LOC | Vienne
+- LOC | NE
+- x | LOC | Ville de Conde
+- LOC | E ¼ SE Mardi 4me du dit
+- LOC | N
+- LOC | NNO
+- x | LOC | Ville de la Garde
+- LOC | ENE
+- LOC | N
+- LOC | NNO
+- LOC | mer de N avons
+- LOC | Louoÿe
+- LOC | Brie
+- x | LOC | Bayonne
+- x | LOC | Garde
+- LOC | E ¼ SE Distance 1 Lieux
+- LOC | NNO
+- LOC | Nord
+- x | LOC | Cap Sillere
+- LOC | ENE
+- LOC | voyent
+- x | LOC | baie de Bayonne de Galise
+- x | LOC | Baie de Bayonne
+- LOC | NNO
+- LOC | Pointe
+- LOC | Retourne
+- LOC | Chaloupe
+- x | LOC | Rade de Bayonne
+- LOC | voyent
+- LOC | mer de NO
+- LOC | NE
+- LOC | E
+- LOC | Brasse d'Eau
+- LOC | NNO
+- LOC | mer de NO
+- LOC | Rive
+- LOC | Eau
+- LOC | Sa-ble
+- LOC | Nord
+- LOC | Samedi
+- LOC | NE
+- LOC | NI ¼
+- LOC | NNO
+- LOC | E ¼ SE
+- LOC | N
+- LOC | NNE
+- LOC | Ris
+- LOC | La Gran Voille
+- LOC | ENE
+- x | LOC | Le Cap Finisterre
+- LOC | N¼ NE Lundi
+- LOC | N
+- LOC | Rive
+- LOC | ENE
+- LOC | Gouverne de Sus
+- LOC | Le Seu les îsles
+- LOC | babor
+- LOC | Brasses
+- LOC | Eaufon de Sable Et Grave
+- LOC | SO
+- LOC | NO ¼
+- LOC | Sache
+- LOC | Savec Le
+- x | LOC | Cap Finisterre
+- LOC | N 1/4 NE du compas
+- x | LOC | Le Cap Finisterre
+- LOC | SSO
+- LOC | SO
+- LOC | N Petit vent et calme grosse mer de N temps de brume
+- LOC | N 1/4 NE
+- LOC | Nord
+- LOC | Vendredi
+- LOC | mer de Nord
+- LOC | Sud
+- LOC | N
+- LOC | NNE
+- LOC | Rumb
+- LOC | Nord
+- LOC | Samedi
+- LOC | SSO Et
+- LOC | SO
+- LOC | O
+- LOC | N ¼ Ne du compas
+- LOC | variee
+- LOC | SO
+- LOC | SO
+- LOC | O
+- LOC | S
+- LOC | mer de SO
+- LOC | NO
+- LOC | NE ¼ N
+- LOC | NNE
+- LOC | N 1/4 NE du compas
+- x | LOC | Cap Finisterre
+- LOC | Rumb
+- LOC | Lundi
+- LOC | SO
+- LOC | O
+- LOC | mer de O
+- LOC | NNE
+- LOC | NE
+- LOC | Rumb
+- LOC | 4d Nord
+- LOC | Brasses d'Eau
+- x | LOC | Sorlingue
+- LOC | Liaane
+- LOC | N
+- LOC | E 1/4 SE
+- LOC | SO
+- LOC | Sud
+- LOC | E ¼ SE
+- LOC | E
+- LOC | E ¼ NE
+- LOC | E 1/4 NE
+- LOC | S
+- LOC | SO
+- LOC | mer de O
+- LOC | E
+- LOC | E
+- LOC | ¼ NO
+- LOC | O
+- LOC | Grave
+- LOC | Callou
+- LOC | Brasses d'Eau
+- LOC | E
+- x | LOC | Pointe St. Elene
+- LOC | N
+- LOC | SO
+- LOC | O
+- LOC | Nord
+- x | LOC | St. Elenne
+- x | LOC | Cap de Vebesiers
+- LOC | E
+- LOC | E¼ NE du compas
+- LOC | Cap
+- LOC | ENE
+- LOC | Gouver-
+- LOC | E
+- LOC | La Pte
+
+## GPE: 0
+## DATE: 0
+
+# HCA_32_1828_2_StadenStockholm.txt
+
+## LOC: 2
+- LOC | deek
+- LOC | Zlijter
+
+## GPE: 27
+- GPE | stadt gegaen
+- GPE | klock
+- GPE | noort
+- GPE | west maer reefden
+- GPE | lootsser
+- GPE | klock
+- GPE | mosst
+- GPE | logd
+- GPE | interessel
+- GPE | Vant
+- GPE | West to
+- GPE | vant West
+- GPE | Redelijck
+- GPE | Caapelde vant Z.W.
+- GPE | den West
+- GPE | Norden
+- GPE | steef
+- GPE | vant Zuijden
+- GPE | Vaer
+- GPE | coors
+- GPE | breeste
+- GPE | vant
+- GPE | onse Coers
+- GPE | Coors
+- GPE | Flage
+- x | GPE | Cadia
+- GPE | Capn
+
+## DATE: 15
+- x | DATE | 1709
+- x | DATE | 1 december
+- DATE | 50 paar
+- x | DATE | 1710
+- x | DATE | 1 Januari
+- DATE | 8 uur
+- DATE | ZWtW
+- DATE | ZWtW
+- DATE | twee dagen
+- DATE | ZWtW
+- DATE | ZWtW
+- DATE | 1gr
+- DATE | OtN½N 7 1½ mijl
+- x | DATE | 1 februarij
+- DATE | 2gr
+
